@@ -1,0 +1,18 @@
+# API Automation Framework - Dependencies
+# Python 3.12+
+
+requests==2.32.3
+urllib3==2.2.3
+
+pytest==8.3.4
+pytest-html==4.1.1
+pytest-xdist==3.6.1
+pytest-rerunfailures==15.0
+pytest-timeout==2.3.1
+
+jsonschema==4.23.0
+Faker==33.1.0
+python-dotenv==1.0.1
+
+allure-pytest==2.13.5
+allure-python-commons==2.13.5

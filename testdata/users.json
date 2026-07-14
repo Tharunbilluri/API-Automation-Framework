@@ -1,0 +1,10 @@
+{
+  "valid_user_id": 1,
+  "invalid_user_id": 999999,
+  "update_payload": {
+    "firstName": "Automation",
+    "lastName": "Engineer",
+    "age": 30
+  },
+  "users_list_keys": ["users", "total", "skip", "limit"]
+}

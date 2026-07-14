@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OrderCart",
+  "type": "object",
+  "required": ["id", "products", "total", "userId"],
+  "properties": {
+    "id": { "type": "integer" },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "price", "quantity", "total"],
+        "properties": {
+          "id": { "type": "integer" },
+          "title": { "type": "string" },
+          "price": { "type": "number" },
+          "quantity": { "type": "integer" },
+          "total": { "type": "number" },
+          "discountPercentage": { "type": ["number", "null"] },
+          "discountedTotal": { "type": ["number", "null"] },
+          "thumbnail": { "type": ["string", "null"] }
+        },
+        "additionalProperties": true
+      }
+    },
+    "total": { "type": "number" },
+    "discountedTotal": { "type": ["number", "null"] },
+    "userId": { "type": "integer" },
+    "totalProducts": { "type": ["integer", "null"] },
+    "totalQuantity": { "type": ["integer", "null"] }
+  },
+  "additionalProperties": true
+}

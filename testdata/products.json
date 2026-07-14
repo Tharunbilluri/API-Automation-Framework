@@ -1,0 +1,12 @@
+{
+  "valid_product_id": 1,
+  "invalid_product_id": 999999,
+  "update_payload": {
+    "title": "Updated Automation Product",
+    "price": 99.99
+  },
+  "products_list_keys": ["products", "total", "skip", "limit"],
+  "valid_cart_id": 1,
+  "invalid_cart_id": 999999,
+  "carts_list_keys": ["carts", "total", "skip", "limit"]
+}

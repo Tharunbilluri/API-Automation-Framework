@@ -1,0 +1,20 @@
+{
+  "valid": {
+    "username": "emilys",
+    "password": "emilyspass"
+  },
+  "invalid_password": {
+    "username": "emilys",
+    "password": "wrong-password-123"
+  },
+  "invalid_username": {
+    "username": "does_not_exist_xyz",
+    "password": "emilyspass"
+  },
+  "missing_password": {
+    "username": "emilys"
+  },
+  "missing_username": {
+    "password": "emilyspass"
+  }
+}

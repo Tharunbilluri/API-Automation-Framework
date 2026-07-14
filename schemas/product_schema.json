@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Product",
+  "type": "object",
+  "required": ["id", "title", "price"],
+  "properties": {
+    "id": { "type": "integer" },
+    "title": { "type": "string" },
+    "description": { "type": ["string", "null"] },
+    "category": { "type": ["string", "null"] },
+    "price": { "type": "number" },
+    "discountPercentage": { "type": ["number", "null"] },
+    "rating": { "type": ["number", "null"] },
+    "stock": { "type": ["integer", "null"] },
+    "tags": {
+      "type": ["array", "null"],
+      "items": { "type": "string" }
+    },
+    "brand": { "type": ["string", "null"] },
+    "sku": { "type": ["string", "null"] },
+    "thumbnail": { "type": ["string", "null"] },
+    "images": {
+      "type": ["array", "null"],
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}
